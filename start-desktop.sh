@@ -19,7 +19,7 @@ fi
 # Start virtual framebuffer if not running
 if ! pgrep Xvfb > /dev/null; then
   echo "[*] Starting virtual X server..."
-  Xvfb :1 -screen 0 1280x800x24 &
+  Xvfb :1 -screen 0 1920x1080x24 &
   sleep 2
 fi
 
